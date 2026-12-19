@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     refresh_token_expire_days: int = 7
     cookie_secure: bool = False
 
-    database_url: str = "mysql+pymysql://rec_user:rec_password@localhost:3307/recommendation_db?charset=utf8mb4"
+    database_url: str = "mysql+mysqldb://rec_user:rec_password@localhost:3307/recommendation_db?charset=utf8mb4"
     redis_url: str = "redis://localhost:6379/0"
     redis_default_ttl: int = 300
 
