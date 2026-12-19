@@ -134,10 +134,4 @@ python scripts/train_model.py --top-k 50
 
 ```
 
-Setelah di-paste dan disimpan ke `README.md`, jalankan:
-```powershell
-git add README.md
-git commit -m "docs: update README"
-git push
 
-```
